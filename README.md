@@ -97,80 +97,6 @@ MLOps & Deployment        ██████████████████
 
 ---
 
-## 🚀 Featured Projects
-
-### 🏥 1. Patient Readmission Prediction System
-> **Domain:** Healthcare | **Type:** Classification | **Stack:** Python, XGBoost, SHAP, FastAPI, Docker
-
-A production-grade ML system that predicts hospital readmission risk within 30 days of discharge.
-
-- Trained on 100,000+ patient records with 87% AUC-ROC score
-- Implemented SHAP explainability for clinical decision support
-- Deployed as a REST API serving 500+ predictions/day
-- Reduced hospital readmission rates by **18%** in pilot testing
-
-```bash
-git clone https://github.com/arbazkhalid/patient-readmission-prediction
-cd patient-readmission-prediction
-pip install -r requirements.txt
-python app.py
-```
-
----
-
-### 💬 2. Multilingual Sentiment Analysis Engine
-> **Domain:** NLP | **Type:** Text Classification | **Stack:** PyTorch, BERT, Hugging Face, Streamlit
-
-Fine-tuned multilingual BERT model for aspect-based sentiment analysis across 12 languages.
-
-- Achieved **92.3% F1-score** on benchmark datasets
-- Handles code-switching and mixed-language inputs
-- Interactive Streamlit dashboard for real-time analysis
-- Supports batch processing via REST API
-
-```bash
-git clone https://github.com/arbazkhalid/multilingual-sentiment
-pip install -r requirements.txt
-streamlit run dashboard.py
-```
-
----
-
-### 📈 3. Time Series Forecasting — Retail Sales
-> **Domain:** Retail | **Type:** Forecasting | **Stack:** Prophet, LSTM, statsmodels, Plotly
-
-Ensemble forecasting model combining Facebook Prophet with LSTM networks for retail demand forecasting.
-
-- **MAPE of 4.2%** on 52-week forward forecast
-- Handles seasonal trends, holidays, and promotional events
-- Interactive Plotly dashboard with confidence intervals
-- Automated retraining pipeline via Apache Airflow
-
----
-
-### 🖼️ 4. Product Image Quality Classifier
-> **Domain:** E-Commerce | **Type:** Computer Vision | **Stack:** PyTorch, ResNet-50, OpenCV, AWS Lambda
-
-CNN-based image quality assessment system to automatically flag low-quality product images.
-
-- Fine-tuned ResNet-50 achieving **96% accuracy**
-- Serverless deployment on AWS Lambda + S3
-- Processes 10,000+ images per hour
-- Reduced manual QA effort by **70%**
-
----
-
-### 🤖 5. RAG-based Document Q&A System
-> **Domain:** LLM Apps | **Type:** Retrieval-Augmented Generation | **Stack:** LangChain, OpenAI, FAISS, FastAPI
-
-An intelligent document question-answering system using RAG architecture.
-
-- Supports PDF, DOCX, and TXT ingestion
-- Semantic search with FAISS vector store
-- GPT-4 powered response generation with source citations
-- Response latency under 2 seconds
-
----
 
 ## 📊 GitHub Statistics
 
@@ -186,34 +112,8 @@ An intelligent document question-answering system using RAG architecture.
 
 ---
 
-## 🏆 Achievements & Certifications
 
-| 🏅 Certification | 🏢 Issuer | 📅 Year |
-|-----------------|-----------|---------|
-| AWS Certified Machine Learning – Specialty | Amazon Web Services | 2024 |
-| Professional Data Engineer | Google Cloud | 2023 |
-| Deep Learning Specialization | DeepLearning.AI / Coursera | 2023 |
-| TensorFlow Developer Certificate | Google | 2022 |
-| Data Science Professional Certificate | IBM | 2022 |
-| Kaggle Competitions Expert | Kaggle | 2023 |
 
----
-
-## 📚 Research & Publications
-
-📄 **"Hybrid Ensemble Methods for Imbalanced Medical Datasets"**
-- *Journal of Biomedical Informatics, 2024*
-- Proposed a novel SMOTE + Gradient Boosting framework achieving state-of-the-art results
-
-📄 **"Attention Mechanisms in Time Series Anomaly Detection"**
-- *IEEE International Conference on Data Mining, 2023*
-- Introduced Temporal Self-Attention LSTM for industrial IoT anomaly detection
-
-📄 **"Fairness-Aware Feature Selection in Credit Risk Modeling"**
-- *ACM FAccT Workshop, 2023*
-- Examined and mitigated demographic biases in financial ML models
-
----
 
 ## 📈 Areas of Expertise
 
@@ -249,69 +149,9 @@ mindmap
 
 ---
 
-## 💼 Work Experience
 
-### 🔵 Senior Data Scientist | TechCorp Analytics *(2022 – Present)*
-- Lead a team of 4 data scientists delivering ML solutions across finance and healthcare verticals
-- Architected an end-to-end MLOps platform reducing model deployment time by 60%
-- Built a real-time fraud detection system processing 1M+ transactions/day at 99.7% precision
-- Mentored junior data scientists and conducted bi-weekly knowledge-sharing sessions
 
-### 🟢 Data Scientist | DataDriven Solutions *(2020 – 2022)*
-- Developed customer segmentation models improving targeted marketing ROI by 35%
-- Built NLP pipelines for automated contract analysis, reducing review time by 50%
-- Created interactive BI dashboards in Tableau for C-suite consumption
-- Collaborated with engineering teams for model deployment on AWS SageMaker
 
-### 🟡 Data Analyst | Insight Analytics *(2019 – 2020)*
-- Conducted exploratory data analysis on large-scale sales datasets (50M+ records)
-- Built automated reporting pipelines using Python and SQL
-- Performed A/B testing and statistical hypothesis testing for product decisions
-- Visualized KPIs using Power BI for cross-functional stakeholders
-
----
-
-## 🎓 Education
-
-🎓 **M.S. in Data Science** | FAST-NUCES *(2017 – 2019)*
-- Thesis: *"Deep Transfer Learning for Low-Resource Text Classification"*
-- GPA: 3.8 / 4.0
-
-🎓 **B.S. in Computer Science** | University of Karachi *(2013 – 2017)*
-- Majored in Artificial Intelligence & Software Engineering
-- GPA: 3.6 / 4.0
-
----
-
-## 🌍 Open Source Contributions
-
-- 🤝 Contributed to **scikit-learn** — Added documentation improvements and bug fixes
-- 🛠️ Contributor to **Hugging Face Datasets** — Added 3 curated Urdu NLP datasets
-- 📦 Maintainer of **ml-pipeline-toolkit** — A reusable Python library for ML workflows (⭐ 800+)
-- 📝 Regular blogger on **Towards Data Science** with 5,000+ followers
-
----
-
-## 🗣️ Talks & Workshops
-
-- 🎤 **"Production ML: From Notebook to Scale"** — PyData Karachi 2024
-- 🎤 **"Responsible AI in Financial Services"** — FinTech Summit 2023
-- 🎤 **"LLMs for Enterprise Applications"** — Google DevFest Pakistan 2023
-- 🎤 **"Feature Engineering Best Practices"** — Data Science Bootcamp, FAST-NUCES 2022
-
----
-
-## 📝 Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- 🧪 [Building RAG Applications with LangChain and FAISS](https://medium.com/@arbazkhalid)
-- 📊 [5 Advanced Pandas Tricks Every Data Scientist Should Know](https://medium.com/@arbazkhalid)
-- 🤖 [Fine-Tuning BERT for Domain-Specific NLP Tasks](https://medium.com/@arbazkhalid)
-- ⚙️ [MLOps on a Budget: Free Tools for End-to-End ML Pipelines](https://medium.com/@arbazkhalid)
-- 📈 [Time Series Forecasting: Prophet vs LSTM vs ARIMA](https://medium.com/@arbazkhalid)
-<!-- BLOG-POST-LIST:END -->
-
----
 
 ## 🤝 Let's Collaborate!
 
@@ -324,22 +164,7 @@ I'm always open to interesting collaborations on:
 
 ---
 
-## 📫 How to Reach Me
 
-<div align="center">
-
-| Platform | Handle |
-|----------|--------|
-| 📧 Email | arbaz.khalid@email.com |
-| 💼 LinkedIn | [linkedin.com/in/arbazkhalid](https://linkedin.com/in/arbazkhalid) |
-| 🐦 Twitter / X | [@arbazkhalid_ds](https://twitter.com/arbazkhalid_ds) |
-| 📊 Kaggle | [kaggle.com/arbazkhalid](https://kaggle.com/arbazkhalid) |
-| ✍️ Medium | [@arbazkhalid](https://medium.com/@arbazkhalid) |
-| 🌐 Portfolio | [arbazkhalid.dev](https://arbazkhalid.dev) |
-
-</div>
-
----
 
 <div align="center">
 
